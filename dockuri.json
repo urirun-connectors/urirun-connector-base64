@@ -1,0 +1,49 @@
+{
+  "$schema": "https://wellmanifest.org/schemas/dockuri-manifest.schema.json",
+  "app": "urirun-connector-base64",
+  "version": "0.1.0",
+  "description": "Ultra-fast Base64 encoding/decoding connector with zero cold-start UDS daemon.",
+  "transport": {
+    "type": "uds",
+    "socket": "/tmp/dockuri_base64.sock",
+    "auto_spawn": true,
+    "spawn_cmd": ["php", "cli.php", "daemon"],
+    "fallback": "native"
+  },
+  "procedures": {
+    "base64.encode": {
+      "description": "Encode string or payload into Base64 format.",
+      "effect": "pure",
+      "timeout_ms": 50,
+      "shm_supported": false,
+      "schema": {
+        "input": {
+          "type": "object",
+          "properties": { "text": { "type": "string" } },
+          "required": ["text"]
+        },
+        "output": {
+          "type": "object",
+          "properties": { "result": { "type": "string" } }
+        }
+      }
+    },
+    "base64.decode": {
+      "description": "Decode Base64 string into plaintext.",
+      "effect": "pure",
+      "timeout_ms": 50,
+      "shm_supported": false,
+      "schema": {
+        "input": {
+          "type": "object",
+          "properties": { "text": { "type": "string" } },
+          "required": ["text"]
+        },
+        "output": {
+          "type": "object",
+          "properties": { "result": { "type": "string" } }
+        }
+      }
+    }
+  }
+}
