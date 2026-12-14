@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:49c7ff653318a35ed49a4fb93fec86a9a00fc745d61d689d94042ccc232cbdc2",
+      "effects": [
+        "read"
+      ],
+      "id": "codec://host/text/query/base64",
+      "scheme": "codec",
+      "source_id": "BASE64_ROUTES",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "codec://host/text/query/base64"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "BASE64_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "connector.registry.policy",
+  "spec_sha256": "sha256:3ed165b74cff559436292f9c772191533c593514056ecb246adfc9e1f935f392",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

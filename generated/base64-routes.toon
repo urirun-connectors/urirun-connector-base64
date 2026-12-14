@@ -1,0 +1,3 @@
+# wellmanifest.registry/toon@1 projection=BASE64_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[1]{id,uri,source_kind,effects}:
+  codec://host/text/query/base64,codec://host/text/query/base64,connector,read
